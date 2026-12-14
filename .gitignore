@@ -1,0 +1,17 @@
+# No raw host, network or firmware evidence in public history
+*.ucode
+*.pnvm
+*.ko
+*.o
+*.log
+*.pcap
+*.pcapng
+*.dump
+*.core
+*.pem
+*.key
+.env
+.env.*
+build/
+scratch/
+secrets/
